@@ -1,6 +1,6 @@
 {
-    "name": "magazine_infos_redacteurs",
-    "short_name": "magazine_infos_redacteurs",
+    "name": "magazine_infos_firebase",
+    "short_name": "magazine_infos_firebase",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

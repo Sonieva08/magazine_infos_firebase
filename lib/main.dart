@@ -1,6 +1,12 @@
 import 'package:flutter/material.dart';
-import 'views/redacteur_interface.dart';
-void main() {
+import 'package:firebase_core/firebase_core.dart';
+
+import 'theme/app_theme.dart';
+import 'views/page_accueil.dart';
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp();
   runApp(const MyApp());
 }
 
@@ -12,12 +18,8 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Magazine Infos - Gestion des rédacteurs',
-      theme: ThemeData(
-             primarySwatch: Colors.pink,
-        useMaterial3: true,
-      ),
-      home: const RedacteurInterface(),
+      theme: AppTheme.clair(),
+      home: PageAccueil(),
     );
   }
-  
 }

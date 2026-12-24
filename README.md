@@ -1,17 +1,40 @@
-# magazine_infos_redacteurs
+# Magazine Infos — Gestion des rédacteurs
 
-A new Flutter project.
+Application Flutter de gestion des rédacteurs avec Cloud Firestore. L’interface
+permet de consulter, rechercher, ajouter, modifier et supprimer des profils.
 
-## Getting Started
+## Prérequis
 
-This project is a starting point for a Flutter application.
+- Flutter et Dart compatibles avec les versions indiquées dans `pubspec.yaml`
+- Un projet Firebase avec Cloud Firestore activé
+- Un appareil Android ou un émulateur
 
-A few resources to get you started if this is your first Flutter project:
+## Configuration Firebase Android
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+1. Dans Firebase Console, ajoutez une application Android avec l’identifiant
+   `com.example.magazine_infos_redacteurs`.
+2. Téléchargez son fichier `google-services.json` et placez-le dans
+   `android/app/google-services.json`.
+3. Dans Firestore Database, créez la collection `redacteurs`. Chaque document
+   utilise les champs texte `nom` et `specialite`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Le fichier `google-services.json` est exclu de Git : chaque développeur doit
+ajouter la configuration de son propre projet Firebase.
+
+## Lancer l’application
+
+Depuis la racine du projet :
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Vérifier le code
+
+```bash
+flutter analyze
+```
+
+La configuration Firebase Web n’est pas incluse. Pour lancer l’application
+dans Chrome, il faudra ajouter et initialiser les options Firebase Web.
